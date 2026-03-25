@@ -1,0 +1,39 @@
+.carousel-item img {
+    height: 280px;
+    object-fit: cover;
+}
+
+/* static/css/style.css */
+.navbar {
+    height: 56px;
+}
+
+.navbar input {
+    border-radius: 2px;
+}
+
+
+/* cards */
+
+.card-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Same size cards */
+.card {
+  width: 220px;
+  height: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Control image size */
+.card img {
+  height: 140px;
+  object-fit: contain;
+  padding: 10px;
+}
+

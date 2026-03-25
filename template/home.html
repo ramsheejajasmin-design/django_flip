@@ -1,0 +1,133 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Flipkart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+
+
+
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3">
+  <a class="navbar-brand fw-bold" href="#">
+      <img src="{% static 'images/flipkart_logo.jpg' %}" height="30">
+      Flipkart
+  </a>
+
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#fkNavbar">
+      <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="fkNavbar">
+
+    <!-- Search -->
+    <form class="d-flex mx-auto w-50">
+      <input class="form-control" type="search" placeholder="Search for products">
+      <button class="btn btn-light ms-2">Search</button>
+    </form>
+
+    <!-- Right Menu -->
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item">
+        <a class="btn btn-light me-3">Login</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#">
+          🛒 Cart
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+
+
+
+
+
+
+<div id="flipkartCarousel" class="carousel slide" data-bs-ride="carousel">
+
+  <!-- Indicators (dots) -->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#flipkartCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#flipkartCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#flipkartCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static 'images/img1.jpg' %}" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/img2.jpg' %}" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/img3.jpg' %}" class="d-block w-100" alt="">
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#flipkartCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#flipkartCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!--Bootstrap layout = container → row → col → card-->
+<div class="container mt-4">
+  <div class="row">
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="{% static 'images/card1.jpg' %}" class="card-img-top">
+        <div class="card-body">
+          <p class="card-text">Egate Atom 3X | Native FHD 1080p & 4K Support</p>
+          <a href="#" class="btn btn-primary">Add to cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="{% static 'images/card2.jpg' %}" class="card-img-top">
+        <div class="card-body">
+          <p class="card-text">Mi Sound Outdoor 30W, IP67</p>
+          <a href="#" class="btn btn-primary">Add to cart</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="card">
+        <img src="{% static 'images/card3.jpg' %}" class="card-img-top">
+        <div class="card-body">
+          <p class="card-text">Canon Camera</p>
+          <a href="#" class="btn btn-primary">Add to cart</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+
+
+<script src="{% static 'js/script.js' %}"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
